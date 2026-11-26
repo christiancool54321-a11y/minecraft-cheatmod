@@ -1,0 +1,6 @@
+name=Creative Mode Toggle
+category=CHEATS
+description=Creative while on, survival when off.
+type=command
+on_enable=gamemode creative
+on_disable=gamemode survival

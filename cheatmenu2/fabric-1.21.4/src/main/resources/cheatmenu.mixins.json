@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.cheatmenu.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

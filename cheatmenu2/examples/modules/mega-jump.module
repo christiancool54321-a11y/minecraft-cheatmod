@@ -1,0 +1,11 @@
+# Drop this file in .minecraft/cheatmenu/modules/ then press "Reload Addons" in the menu.
+name=Mega Jump
+category=MOVEMENT
+description=Jump really high (server-side attribute).
+type=attribute
+attribute=minecraft:jump_strength
+default=0.42
+value=2.5
+min=0.42
+max=10
+step=0.5

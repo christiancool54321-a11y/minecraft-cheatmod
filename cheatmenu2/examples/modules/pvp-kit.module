@@ -1,0 +1,5 @@
+name=PvP Kit
+category=ITEMS
+description=Sword, bow, arrows, gapples.
+type=action
+run=give @s minecraft:diamond_sword | give @s minecraft:bow | give @s minecraft:arrow 64 | give @s minecraft:golden_apple 16

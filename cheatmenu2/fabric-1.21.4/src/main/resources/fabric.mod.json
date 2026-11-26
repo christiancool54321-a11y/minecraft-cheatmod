@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "cheatmenu",
+  "version": "${version}",
+  "name": "Cheat Menu",
+  "description": "Right Shift opens a menu of 140+ cheats. Add more at runtime with addons.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.cheatmenu.fabric.CheatMenuFabric"] },
+  "mixins": ["cheatmenu.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+}

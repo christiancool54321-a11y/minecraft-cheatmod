@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cheatmenu",
+  "version": "${version}",
+  "name": "Cheat Menu",
+  "description": "Right Shift opens a menu of 140+ cheats. Build for Minecraft 1.18.2.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.cheatmenu.fabric.CheatMenuFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.13.3",
+    "minecraft": "~1.18.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

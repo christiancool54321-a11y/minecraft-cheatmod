@@ -1,0 +1,6 @@
+name=Super Speed Effect
+category=EFFECTS
+description=Speed potion effect.
+type=effect
+effect=minecraft:speed
+level=6

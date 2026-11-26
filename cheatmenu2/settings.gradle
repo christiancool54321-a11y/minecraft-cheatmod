@@ -1,0 +1,15 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'cheatmenu'
+include 'core'
+include 'fabric-1.21.4'
+include 'fabric-1.20.4'
+include 'fabric-1.19.4'
+include 'fabric-1.18.2'
+// Each fabric-<version> module is a full, separate build of the same cheats for that
+// Minecraft version. Add another one the same way to cover a version not listed here.

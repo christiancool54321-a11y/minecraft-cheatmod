@@ -1,0 +1,5 @@
+Source for the sample addon is in ../sample-addon/src. To build your own:
+  javac -cp core.jar -d out MyAddon.java
+  copy src/META-INF into out/
+  jar --create --file my-addon.jar -C out .
+Drop my-addon.jar into .minecraft/cheatmenu/addons/ and press Client > Reload Addons.
